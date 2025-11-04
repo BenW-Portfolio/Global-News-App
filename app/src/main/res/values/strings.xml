@@ -1,0 +1,43 @@
+
+<resources>
+    <string name="app_name">Android_News_App</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">News App Login</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+
+    <!-- Main Search Screen -->
+    <string name="search_term_hint">Enter search term</string>
+    <string name="search">Search</string>
+    <string name="local_news">Local News</string>
+    <string name="top_headlines">Top Headlines</string>
+
+    <!-- Sources/Headlines Screen -->
+    <string name="search_for">Search for: \'%s\'</string>
+    <string name="category">Category</string>
+    <string name="skip_source_selection">Skip Source Selection</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+    <string name="page_of">Page %1$d of %2$d</string>
+    <string name="no_headlines_found">No headlines found for this category.</string>
+
+    <!-- Results Screen -->
+    <string name="results_for">Results for \'%s\'</string>
+    <string name="source_results_for">%1$s results for \'%2$s\'</string>
+    <string name="no_articles_found">No articles found.</string>
+
+    <!-- Article Item -->
+    <string name="article_thumbnail">Article thumbnail</string>
+    <string name="unknown_source">Unknown Source</string>
+    <string name="no_title">No Title</string>
+    <string name="no_description">No description available.</string>
+
+    <!-- Maps Screen -->
+    <string name="maps_long_press_prompt">Long-press on map for local news</string>
+    <string name="maps_results_for">Results for %s</string>
+    <string name="news_for_location">News for %s</string>
+</resources>
+
+  
